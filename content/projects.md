@@ -26,7 +26,7 @@ Gioco di carte napoletane per più giocatori: si estraggono le carte, si complet
 - 📱 Installabile sul telefono come app (PWA), su Android e iOS
 - 🔐 Il server decide estrazioni e premi; ogni giocatore vede solo la propria cartella
 
-**Release:** v3.4.0 — Dicembre 2026
+**Release:** v3.5.0 — Dicembre 2026
 
 <div style="margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap;">
 

@@ -3,6 +3,7 @@ title: "ComboCard: le carte napoletane in tempo reale, ognuno dal proprio telefo
 slug: "combocard-gioco-di-carte-napoletane-in-tempo-reale"
 date: 2026-12-02T23:00:00+01:00
 draft: false
+summary: "Le carte napoletane, un tavolo di amici e un telefono a testa. Ti racconto ComboCard, il mio nuovo gioco multiplayer: come si gioca, come l'ho costruito con l'AI e come installarlo sul telefono. Si gioca con crediti senza valore reale."
 author: "Gregorio La Gamba"
 description: "Il mio nuovo progetto: un gioco di carte napoletane per più giocatori, con crediti di gioco senza valore reale. Come si gioca, come è fatto, come l'ho costruito con l'AI e come installarlo sul telefono."
 tags: ["ComboCard", "carte napoletane", "gioco di carte", "PWA", "AI", "software development"]
@@ -26,17 +27,16 @@ weight: 4
 
 L'idea si spiega in fretta: è parente della tombola, ma al posto dei numeri ci sono le 40 carte del mazzo italiano. Funziona sia quando si è tutti nella stessa stanza, ognuno con il proprio telefono, sia quando si è a distanza.
 
-Puoi provarlo su **[combocard.it](https://combocard.it/)**. È un progetto giovane: se qualcosa non ti torna, [scrivimi](/contact/).
+Puoi provarlo su **[combocard.it](https://combocard.it/)**. È un progetto giovane: se qualcosa non ti torna, scrivi a [info@combocard.it](mailto:info@combocard.it).
 
-<!--more-->
+> 😴 **Se vedi uno schermo nero, niente paura: il gioco stava facendo un pisolino.**
+> Quando per mezz'ora non gioca nessuno, ComboCard si addormenta. Il primo che arriva lo sveglia: compare una schermata nera con delle scritte in inglese. Non si è rotto niente e non devi fare nulla. Aspetta circa un minuto e il gioco arriva.
 
 ## Come si gioca
 
 Ogni giocatore riceve una **cartella di 25 carte**, ordinata per valore (le righe) e per seme (le colonne). Quando esce una carta che hai, si copre da sola: non devi segnare niente.
 
 {{< img src="/images/posts/combocard/partita.jpg" alt="La cartella di un giocatore durante la partita, con tre carte già coperte" width="320px" align="center" >}}
-
-*La cartella durante una partita di prova, con giocatori inventati.*
 
 Chi completa per primo una combinazione ottiene una quota dei crediti in palio. Le quote qui sotto sono quelle predefinite:
 
@@ -52,12 +52,12 @@ Ci sono poi alcune regole che rendono la partita più interessante:
 
 - **Il Jolly.** Ne hai uno a partita: quando ti manca una sola carta, trasforma una carta della cartella in quella che serve. Non vale per la Combocard Reale e non può mai chiudere la partita.
 - **L'estrazione a turno.** Chi crea la partita può far estrarre tutti, uno alla volta. Se non estrai in tempo la carta esce da sola e ricevi un cartellino giallo, poi rosso.
-- **Il codice partita.** Ogni partita ha un codice breve da copiare o condividere con gli amici.
+- **Partite pubbliche o private.** Puoi creare una partita pubblica, aperta a tutti gli utenti online del gioco, oppure una partita privata, a cui gli amici accedono con un codice breve da copiare o condividere.
 - **L'uscita anticipata.** Se lasci una partita già iniziata, perdi i crediti d'ingresso.
 
-{{< img src="/images/posts/combocard/lobby.jpg" alt="La lobby di una partita con il codice da condividere e l'elenco dei giocatori" width="320px" align="center" >}}
+Questa è una sintesi: il **regolamento completo e preciso si trova dentro l'applicazione**, alla voce **Le regole**.
 
-*La lobby: il codice in grande, da condividere, e chi è già al tavolo.*
+{{< img src="/images/posts/combocard/lobby.jpg" alt="La lobby di una partita con il codice da condividere e l'elenco dei giocatori" width="320px" align="center" >}}
 
 Le carte meritano due parole: le illustrazioni derivano da un **mazzo napoletano stampato a Napoli nel 1875** da Luigi Pignalosa, oggi nella collezione del [British Museum](https://www.britishmuseum.org/collection/object/P_1875-1211-172-211), nelle fotografie disponibili su Wikimedia Commons.
 
@@ -101,34 +101,34 @@ Per chi è curioso, in breve:
 - **Dati:** PostgreSQL.
 - **Qualità:** test automatici su backend e frontend, test end-to-end con Playwright e controlli in CI.
 
-La scelta a cui tengo di più è che **decide il server**: estrazioni, vincoli di tempo e assegnazione delle quote avvengono lì, e ogni telefono riceve solo ciò che il suo giocatore può vedere. Il mazzo e le cartelle degli altri non arrivano mai al browser.
+Ogni dispositivo riceve solo ciò che il suo giocatore può vedere. Il mazzo e le cartelle degli altri non arrivano mai al browser. Estrazioni, vincoli di tempo e assegnazione delle quote sono tutte **decise dal server**.
 
 ## Costruirlo con l'AI, con delle regole
 
-ComboCard è anche un banco di prova per lo sviluppo assistito da AI. Ho lavorato con **Claude**, l'assistente di Anthropic: oltre la metà dei commit del repository lo riporta come coautore.
+ComboCard è stato per me anche un banco di prova per lo sviluppo assistito da AI. Ho lavorato con **Claude**, l'assistente di Anthropic: oltre la metà dei commit del repository lo riporta come coautore.
 
-Quello che ho trovato utile non è "far scrivere il codice all'AI", ma darle un contesto e dei confini:
+Quello che ho trovato utile non è semplicemente "far scrivere il codice all'AI", ma darle un contesto e dei confini:
 
 - **Istruzioni di progetto** scritte nel repository: come salvare i dati, come autenticare, cosa un giocatore può vedere e cosa no.
 - **Specifiche e piani** prima delle modifiche più grandi.
 - **Protezioni automatiche** che bloccano, per esempio, la modifica dei file con i segreti e il push diretto sui rami principali.
-- **Test** che controllano anche le regole di prodotto, non solo il codice.
+- **Test** che controllano anche le regole di prodotto (semplicità e pulizia della user interface, user experience ottimale, ..), non solo il codice.
 
-L'AI accelera molto, ma le decisioni su cosa costruire, cosa non costruire e cosa accettare restano una responsabilità umana.
+L'AI ovviamente ha accelerato molto il tempo di realizzazione, ma le decisioni su cosa costruire, cosa non costruire e cosa accettare sono rimaste una responsabilità mia, umana.
 
-## Le scelte che contano
+## Le scelte che tutelano tutti
 
-Un gioco con estrazioni casuali e "premi" va progettato con attenzione. Queste sono le linee che mi sono dato:
+Un gioco con estrazioni casuali e "premi" va progettato tenendo conto di alcune considerazioni. Queste sono le linee guida che mi sono dato:
 
 - **Crediti senza valore reale.** Si prendono gratis, non si comprano, non si convertono in denaro o beni e non si rimborsano. Un test automatico fallisce se nel codice compaiono, per esempio, una libreria di pagamento o simboli di valuta nelle schermate.
-- **Solo maggiorenni.** Alla registrazione si dichiara di avere almeno 18 anni.
+- **Solo utenti maggiorenni.** Alla registrazione si dichiara di avere almeno 18 anni.
 - **Chiarezza sui dati.** Informativa sulla privacy e termini d'uso si accettano alla registrazione, e dall'app puoi eliminare il tuo account.
 
-Il tono vuole essere quello di un passatempo tra amici, non di una scommessa.
+L'obiettivo è farlo diventare un passatempo tra amici, non un gioco che preveda scommesse o premi in denaro.
 
 ## Link utili
 
 - 🎴 [Gioca su combocard.it](https://combocard.it/)
 - 💻 [Codice sorgente su GitHub](https://github.com/org-gregoriolagamba-projects/combocard-game): consultabile e utilizzabile per scopi personali ed educativi, secondo la [licenza del progetto](https://github.com/org-gregoriolagamba-projects/combocard-game/blob/main/LICENSE)
 
-Se lo provi, mi interessa sapere soprattutto una cosa: **alla prima partita si capisce tutto senza spiegazioni?** [Fammi sapere](/contact/).
+Se lo provi, mi interessa sapere soprattutto **cosa ti è piaciuto e cosa miglioreresti** [Fammi sapere](/contact/).
