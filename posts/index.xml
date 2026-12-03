@@ -6,7 +6,7 @@
     <description>Articoli recenti dal blog di Gregorio La Gamba</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 23 Nov 2026 22:30:00 +0100</lastBuildDate><atom:link href="https://gregoriolagamba.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 02 Dec 2026 23:00:00 +0100</lastBuildDate><atom:link href="https://gregoriolagamba.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Benvenuto sul mio blog: innovazione, AI e riflessioni etiche e tecnologiche</title>
       <link>https://gregoriolagamba.github.io/2026/01/02/benvenuto-sul-blog/</link>
@@ -105,10 +105,10 @@
 &lt;li&gt;💼 &lt;a href=&#34;https://linkedin.com/in/gregoriolagamba&#34;&gt;LinkedIn&lt;/a&gt; - networking professionale e newsletter &amp;ldquo;Fermate Brevi&amp;rdquo;&lt;/li&gt;
 &lt;li&gt;🐙 &lt;a href=&#34;https://github.com/gregoriolagamba&#34;&gt;GitHub&lt;/a&gt; - progetti ed esperimenti&lt;/li&gt;
 &lt;li&gt;📡 &lt;a href=&#34;https://gregoriolagamba.github.io/posts/index.xml&#34;&gt;RSS feed&lt;/a&gt; per non perderti i nuovi contenuti&lt;/li&gt;
-&lt;li&gt;📧 &lt;a href=&#34;https://gregoriolagamba.github.io/contact&#34;&gt;Contattami&lt;/a&gt; - per conversazioni più approfondite&lt;/li&gt;
+&lt;li&gt;📧 &lt;a href=&#34;https://gregoriolagamba.github.io/contact/&#34;&gt;Contattami&lt;/a&gt; - per conversazioni più approfondite&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
-&lt;p&gt;&lt;em&gt;P.S. - Se hai feedback su questo blog (design, contenuti, funzionalità), &lt;a href=&#34;https://gregoriolagamba.github.io/contact&#34;&gt;scrivimi&lt;/a&gt;! È un progetto in evoluzione e il tuo input è prezioso.&lt;/em&gt;&lt;/p&gt;</content:encoded>
+&lt;p&gt;&lt;em&gt;P.S. - Se hai feedback su questo blog (design, contenuti, funzionalità), &lt;a href=&#34;https://gregoriolagamba.github.io/contact/&#34;&gt;scrivimi&lt;/a&gt;! È un progetto in evoluzione e il tuo input è prezioso.&lt;/em&gt;&lt;/p&gt;</content:encoded>
     </item>
     
     <item>
@@ -268,6 +268,158 @@
 &lt;p&gt;Hai domande, correzioni o suggerimenti? Trovi i miei contatti nella pagina &lt;a href=&#34;https://gregoriolagamba.github.io/contact/&#34;&gt;Contatti&lt;/a&gt;.&lt;/p&gt;
 &lt;hr&gt;
 &lt;p&gt;&lt;em&gt;Disclaimer: i contenuti di questo manuale e di questo articolo hanno scopo esclusivamente informativo e didattico e non costituiscono consulenza finanziaria, raccomandazione di investimento o sollecitazione all&amp;rsquo;acquisto o alla vendita di strumenti finanziari. Investire comporta il rischio di perdere parte o tutto il capitale.&lt;/em&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    
+    <item>
+      <title>ComboCard: le carte napoletane in tempo reale, ognuno dal proprio telefono</title>
+      <link>https://gregoriolagamba.github.io/2026/12/02/combocard-gioco-di-carte-napoletane-in-tempo-reale/</link>
+      <pubDate>Wed, 02 Dec 2026 23:00:00 +0100</pubDate>
+      <guid>https://gregoriolagamba.github.io/2026/12/02/combocard-gioco-di-carte-napoletane-in-tempo-reale/</guid>
+      <description>Le carte napoletane, un tavolo di amici e un telefono a testa. Ti racconto ComboCard, il mio nuovo gioco multiplayer: come si gioca, come l&amp;rsquo;ho costruito con l&amp;rsquo;AI e come installarlo sul telefono. Si gioca con crediti senza valore reale.</description>
+      <content:encoded>&lt;h2 id=&#34;un-gioco-da-tavolo-sul-telefono&#34;&gt;Un gioco da tavolo, sul telefono&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;ComboCard&lt;/strong&gt; è un gioco di carte napoletane per più giocatori, in tempo reale: si estraggono le carte, si completano le combinazioni e si ottengono i crediti in palio. &lt;strong&gt;Si gioca con crediti di gioco, senza valore reale.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;L&amp;rsquo;idea si spiega in fretta: è parente della tombola, ma al posto dei numeri ci sono le 40 carte del mazzo italiano. Funziona sia quando si è tutti nella stessa stanza, ognuno con il proprio telefono, sia quando si è a distanza.&lt;/p&gt;
+&lt;p&gt;Puoi provarlo su &lt;strong&gt;&lt;a href=&#34;https://combocard.it/&#34;&gt;combocard.it&lt;/a&gt;&lt;/strong&gt;. È un progetto giovane: se qualcosa non ti torna, scrivi a &lt;a href=&#34;mailto:info@combocard.it&#34;&gt;info@combocard.it&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;😴 &lt;strong&gt;Se vedi uno schermo nero, niente paura: il gioco stava facendo un pisolino.&lt;/strong&gt;
+Quando per mezz&amp;rsquo;ora non gioca nessuno, ComboCard si addormenta. Il primo che arriva lo sveglia: compare una schermata nera con delle scritte in inglese. Non si è rotto niente e non devi fare nulla. Aspetta circa un minuto e il gioco arriva.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&#34;come-si-gioca&#34;&gt;Come si gioca&lt;/h2&gt;
+&lt;p&gt;Ogni giocatore riceve una &lt;strong&gt;cartella di 25 carte&lt;/strong&gt;, ordinata per valore (le righe) e per seme (le colonne). Quando esce una carta che hai, si copre da sola: non devi segnare niente.&lt;/p&gt;
+&lt;img
+  src=&#34;https://gregoriolagamba.github.io/images/posts/combocard/partita.jpg&#34;
+  alt=&#34;La cartella di un giocatore durante la partita, con tre carte già coperte&#34;
+  style=&#34;
+    width: 320px; display: block; margin-left: auto; margin-right: auto; &#34;
+/&gt;
+
+&lt;p&gt;Chi completa per primo una combinazione ottiene una quota dei crediti in palio. Le quote qui sotto sono quelle predefinite:&lt;/p&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Combinazione&lt;/th&gt;
+					&lt;th&gt;Cosa serve&lt;/th&gt;
+					&lt;th&gt;Quota&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;strong&gt;Tris&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;3 carte dello stesso valore&lt;/td&gt;
+					&lt;td&gt;10%&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;strong&gt;Sequenza&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;4 valori consecutivi, di qualsiasi seme&lt;/td&gt;
+					&lt;td&gt;15%&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;strong&gt;Scopa&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;5 carte dello stesso seme&lt;/td&gt;
+					&lt;td&gt;20%&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;strong&gt;Napola&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;3 carte di un valore e 2 di un altro&lt;/td&gt;
+					&lt;td&gt;25%&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;strong&gt;Combocard Reale&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;4 valori consecutivi dello stesso seme&lt;/td&gt;
+					&lt;td&gt;30%, e chiude la partita&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Ci sono poi alcune regole che rendono la partita più interessante:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Il Jolly.&lt;/strong&gt; Ne hai uno a partita: quando ti manca una sola carta, trasforma una carta della cartella in quella che serve. Non vale per la Combocard Reale e non può mai chiudere la partita.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;L&amp;rsquo;estrazione a turno.&lt;/strong&gt; Chi crea la partita può far estrarre tutti, uno alla volta. Se non estrai in tempo la carta esce da sola e ricevi un cartellino giallo, poi rosso.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Partite pubbliche o private.&lt;/strong&gt; Puoi creare una partita pubblica, aperta a tutti gli utenti online del gioco, oppure una partita privata, a cui gli amici accedono con un codice breve da copiare o condividere.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;L&amp;rsquo;uscita anticipata.&lt;/strong&gt; Se lasci una partita già iniziata, perdi i crediti d&amp;rsquo;ingresso.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Questa è una sintesi: il &lt;strong&gt;regolamento completo e preciso si trova dentro l&amp;rsquo;applicazione&lt;/strong&gt;, alla voce &lt;strong&gt;Le regole&lt;/strong&gt;.&lt;/p&gt;
+&lt;img
+  src=&#34;https://gregoriolagamba.github.io/images/posts/combocard/lobby.jpg&#34;
+  alt=&#34;La lobby di una partita con il codice da condividere e l&amp;#39;elenco dei giocatori&#34;
+  style=&#34;
+    width: 320px; display: block; margin-left: auto; margin-right: auto; &#34;
+/&gt;
+
+&lt;p&gt;Le carte meritano due parole: le illustrazioni derivano da un &lt;strong&gt;mazzo napoletano stampato a Napoli nel 1875&lt;/strong&gt; da Luigi Pignalosa, oggi nella collezione del &lt;a href=&#34;https://www.britishmuseum.org/collection/object/P_1875-1211-172-211&#34;&gt;British Museum&lt;/a&gt;, nelle fotografie disponibili su Wikimedia Commons.&lt;/p&gt;
+&lt;h2 id=&#34;installarlo-sul-telefono&#34;&gt;Installarlo sul telefono&lt;/h2&gt;
+&lt;p&gt;ComboCard è una &lt;strong&gt;PWA&lt;/strong&gt; (&lt;em&gt;Progressive Web App&lt;/em&gt;): un sito che puoi aggiungere alla schermata Home e usare come un&amp;rsquo;app, a schermo intero e con la sua icona. Non serve passare da uno store. Per giocare serve comunque la connessione.&lt;/p&gt;
+&lt;p&gt;Il punto di partenza è lo stesso per tutti: apri &lt;a href=&#34;https://combocard.it/&#34;&gt;combocard.it&lt;/a&gt; dal telefono e tocca &lt;strong&gt;Info e contatti&lt;/strong&gt;, in fondo alla schermata di accesso.&lt;/p&gt;
+&lt;img
+  src=&#34;https://gregoriolagamba.github.io/images/posts/combocard/accesso.jpg&#34;
+  alt=&#34;La schermata di accesso di ComboCard con il collegamento Info e contatti in basso&#34;
+  style=&#34;
+    width: 320px; display: block; margin-left: auto; margin-right: auto; &#34;
+/&gt;
+
+&lt;h3 id=&#34;android-chrome&#34;&gt;Android (Chrome)&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;In &lt;strong&gt;Info e contatti&lt;/strong&gt;, cerca la sezione &lt;strong&gt;Installa l&amp;rsquo;app&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;Tocca il pulsante &lt;strong&gt;Installa l&amp;rsquo;app&lt;/strong&gt; e conferma la richiesta del browser.&lt;/li&gt;
+&lt;li&gt;Trovi l&amp;rsquo;icona di ComboCard tra le tue app.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Se il pulsante non compare, controlla di non averla già installata, oppure usa il menu di Chrome (i tre puntini) e cerca la voce per installare l&amp;rsquo;app o aggiungerla alla schermata Home.&lt;/p&gt;
+&lt;img
+  src=&#34;https://gregoriolagamba.github.io/images/posts/combocard/installa-android.jpg&#34;
+  alt=&#34;Il pulsante Installa l&amp;#39;app nella finestra Info e contatti su Android&#34;
+  style=&#34;
+    width: 320px; display: block; margin-left: auto; margin-right: auto; &#34;
+/&gt;
+
+&lt;h3 id=&#34;iphone-e-ipad-safari&#34;&gt;iPhone e iPad (Safari)&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Apri il sito con &lt;strong&gt;Safari&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;Tocca &lt;strong&gt;Condividi&lt;/strong&gt; (il quadrato con la freccia in su).&lt;/li&gt;
+&lt;li&gt;Scorri e tocca &lt;strong&gt;Aggiungi a Home&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;Tocca &lt;strong&gt;Aggiungi&lt;/strong&gt;: l&amp;rsquo;icona di ComboCard compare sulla Home.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Gli stessi passi sono riportati anche dentro l&amp;rsquo;app.&lt;/p&gt;
+&lt;img
+  src=&#34;https://gregoriolagamba.github.io/images/posts/combocard/installa-ios.jpg&#34;
+  alt=&#34;I passi per aggiungere ComboCard alla Home nella finestra Info e contatti su iPhone&#34;
+  style=&#34;
+    width: 320px; display: block; margin-left: auto; margin-right: auto; &#34;
+/&gt;
+
+&lt;p&gt;Quando esce una nuova versione, l&amp;rsquo;app te la propone e non la applica nel mezzo di una partita.&lt;/p&gt;
+&lt;h2 id=&#34;comè-fatto&#34;&gt;Com&amp;rsquo;è fatto&lt;/h2&gt;
+&lt;p&gt;Per chi è curioso, in breve:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Frontend:&lt;/strong&gt; React 19, Redux Toolkit, Tailwind CSS, build con Vite.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Backend:&lt;/strong&gt; Node.js ed Express, con &lt;strong&gt;Socket.IO&lt;/strong&gt; per gli aggiornamenti in tempo reale.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dati:&lt;/strong&gt; PostgreSQL.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qualità:&lt;/strong&gt; test automatici su backend e frontend, test end-to-end con Playwright e controlli in CI.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Ogni dispositivo riceve solo ciò che il suo giocatore può vedere. Il mazzo e le cartelle degli altri non arrivano mai al browser. Estrazioni, vincoli di tempo e assegnazione delle quote sono tutte &lt;strong&gt;decise dal server&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;costruirlo-con-lai-con-delle-regole&#34;&gt;Costruirlo con l&amp;rsquo;AI, con delle regole&lt;/h2&gt;
+&lt;p&gt;ComboCard è stato per me anche un banco di prova per lo sviluppo assistito da AI. Ho lavorato con &lt;strong&gt;Claude&lt;/strong&gt;, l&amp;rsquo;assistente di Anthropic: oltre la metà dei commit del repository lo riporta come coautore.&lt;/p&gt;
+&lt;p&gt;Quello che ho trovato utile non è semplicemente &amp;ldquo;far scrivere il codice all&amp;rsquo;AI&amp;rdquo;, ma darle un contesto e dei confini:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Istruzioni di progetto&lt;/strong&gt; scritte nel repository: come salvare i dati, come autenticare, cosa un giocatore può vedere e cosa no.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Specifiche e piani&lt;/strong&gt; prima delle modifiche più grandi.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Protezioni automatiche&lt;/strong&gt; che bloccano, per esempio, la modifica dei file con i segreti e il push diretto sui rami principali.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Test&lt;/strong&gt; che controllano anche le regole di prodotto (semplicità e pulizia della user interface, user experience ottimale, ..), non solo il codice.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;L&amp;rsquo;AI ovviamente ha accelerato molto il tempo di realizzazione, ma le decisioni su cosa costruire, cosa non costruire e cosa accettare sono rimaste una responsabilità mia, umana.&lt;/p&gt;
+&lt;h2 id=&#34;le-scelte-che-tutelano-tutti&#34;&gt;Le scelte che tutelano tutti&lt;/h2&gt;
+&lt;p&gt;Un gioco con estrazioni casuali e &amp;ldquo;premi&amp;rdquo; va progettato tenendo conto di alcune considerazioni. Queste sono le linee guida che mi sono dato:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Crediti senza valore reale.&lt;/strong&gt; Si prendono gratis, non si comprano, non si convertono in denaro o beni e non si rimborsano. Un test automatico fallisce se nel codice compaiono, per esempio, una libreria di pagamento o simboli di valuta nelle schermate.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Solo utenti maggiorenni.&lt;/strong&gt; Alla registrazione si dichiara di avere almeno 18 anni.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Chiarezza sui dati.&lt;/strong&gt; Informativa sulla privacy e termini d&amp;rsquo;uso si accettano alla registrazione, e dall&amp;rsquo;app puoi eliminare il tuo account.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;L&amp;rsquo;obiettivo è farlo diventare un passatempo tra amici, non un gioco che preveda scommesse o premi in denaro.&lt;/p&gt;
+&lt;h2 id=&#34;link-utili&#34;&gt;Link utili&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;🎴 &lt;a href=&#34;https://combocard.it/&#34;&gt;Gioca su combocard.it&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;💻 &lt;a href=&#34;https://github.com/org-gregoriolagamba-projects/combocard-game&#34;&gt;Codice sorgente su GitHub&lt;/a&gt;: consultabile e utilizzabile per scopi personali ed educativi, secondo la &lt;a href=&#34;https://github.com/org-gregoriolagamba-projects/combocard-game/blob/main/LICENSE&#34;&gt;licenza del progetto&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Se lo provi, mi interessa sapere soprattutto &lt;strong&gt;cosa ti è piaciuto e cosa miglioreresti&lt;/strong&gt; &lt;a href=&#34;https://gregoriolagamba.github.io/contact/&#34;&gt;Fammi sapere&lt;/a&gt;.&lt;/p&gt;
+</content:encoded>
     </item>
     
   </channel>

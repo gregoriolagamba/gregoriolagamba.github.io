@@ -11,8 +11,50 @@
     </image>
     <generator>Hugo</generator>
     <language>it-IT</language>
-    <lastBuildDate>Mon, 23 Nov 2026 22:30:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:00:00 +0100</lastBuildDate>
     <atom:link href="https://gregoriolagamba.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI</title>
+      <link>https://gregoriolagamba.github.io/tags/ai/</link>
+      <pubDate>Wed, 02 Dec 2026 23:00:00 +0100</pubDate>
+      <guid>https://gregoriolagamba.github.io/tags/ai/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Carte Napoletane</title>
+      <link>https://gregoriolagamba.github.io/tags/carte-napoletane/</link>
+      <pubDate>Wed, 02 Dec 2026 23:00:00 +0100</pubDate>
+      <guid>https://gregoriolagamba.github.io/tags/carte-napoletane/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ComboCard</title>
+      <link>https://gregoriolagamba.github.io/tags/combocard/</link>
+      <pubDate>Wed, 02 Dec 2026 23:00:00 +0100</pubDate>
+      <guid>https://gregoriolagamba.github.io/tags/combocard/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gioco Di Carte</title>
+      <link>https://gregoriolagamba.github.io/tags/gioco-di-carte/</link>
+      <pubDate>Wed, 02 Dec 2026 23:00:00 +0100</pubDate>
+      <guid>https://gregoriolagamba.github.io/tags/gioco-di-carte/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PWA</title>
+      <link>https://gregoriolagamba.github.io/tags/pwa/</link>
+      <pubDate>Wed, 02 Dec 2026 23:00:00 +0100</pubDate>
+      <guid>https://gregoriolagamba.github.io/tags/pwa/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Software Development</title>
+      <link>https://gregoriolagamba.github.io/tags/software-development/</link>
+      <pubDate>Wed, 02 Dec 2026 23:00:00 +0100</pubDate>
+      <guid>https://gregoriolagamba.github.io/tags/software-development/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Analisi Tecnica</title>
       <link>https://gregoriolagamba.github.io/tags/analisi-tecnica/</link>
@@ -84,24 +126,10 @@
       <description></description>
     </item>
     <item>
-      <title>Software Development</title>
-      <link>https://gregoriolagamba.github.io/tags/software-development/</link>
-      <pubDate>Sat, 30 May 2026 10:00:00 +0200</pubDate>
-      <guid>https://gregoriolagamba.github.io/tags/software-development/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Wearables</title>
       <link>https://gregoriolagamba.github.io/tags/wearables/</link>
       <pubDate>Sat, 30 May 2026 10:00:00 +0200</pubDate>
       <guid>https://gregoriolagamba.github.io/tags/wearables/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>AI</title>
-      <link>https://gregoriolagamba.github.io/tags/ai/</link>
-      <pubDate>Fri, 02 Jan 2026 10:00:00 +0100</pubDate>
-      <guid>https://gregoriolagamba.github.io/tags/ai/</guid>
       <description></description>
     </item>
     <item>
@@ -123,13 +151,6 @@
       <link>https://gregoriolagamba.github.io/tags/software/</link>
       <pubDate>Fri, 02 Jan 2026 10:00:00 +0100</pubDate>
       <guid>https://gregoriolagamba.github.io/tags/software/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Tecnologia Etica</title>
-      <link>https://gregoriolagamba.github.io/tags/tecnologia-etica/</link>
-      <pubDate>Fri, 02 Jan 2026 10:00:00 +0100</pubDate>
-      <guid>https://gregoriolagamba.github.io/tags/tecnologia-etica/</guid>
       <description></description>
     </item>
   </channel>
