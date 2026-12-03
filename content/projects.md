@@ -14,23 +14,49 @@ description: "Una selezione dei miei progetti più significativi e dei lavori a 
 
 <div class="project-card" style="border: 2px solid var(--border); border-radius: 12px; padding: 1.5rem; transition: all 0.3s ease;">
 
-### ⌚ BodyMetrics
+### 🎴 ComboCard
 
-**Garmin Connect IQ — Monkey C — Forerunner 265**
+**Gioco multiplayer in tempo reale — React — Node.js — Socket.IO — PWA**
 
-Widget per smartwatch Garmin che permette di monitorare le proprie metriche corporee direttamente sul polso: peso, grasso corporeo, massa muscolare, idratazione e massa ossea, con storico, zone cliniche di riferimento e tracking degli obiettivi.
+Gioco di carte napoletane per più giocatori: si estraggono le carte, si completano le combinazioni e si ottengono i crediti in palio. Si gioca con crediti di gioco, senza valore reale.
 
 **Highlights:**
-- 📊 Storico trend con finestre temporali selezionabili
-- 🎯 Delta rispetto agli obiettivi personalizzati o derivati dal profilo
-- 🌍 Interfaccia in 4 lingue (IT, EN, FR, ES)
-- 🏗️ Architettura a layer clean con renderer, use case e policy separati
+- 🃏 Mazzo napoletano storico del 1875, cinque combinazioni e un Jolly a partita
+- ⚡ Partite da 2 a 10 giocatori, in tempo reale, con codice da condividere
+- 📱 Installabile sul telefono come app (PWA), su Android e iOS
+- 🔐 Il server decide estrazioni e premi; ogni giocatore vede solo la propria cartella
 
-**Release:** v1.0.0 — Maggio 2026
+**Release:** v3.4.0 — Dicembre 2026
 
 <div style="margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap;">
 
-<a href="/bodymetrics/" target="_blank" rel="noopener noreferrer">📖 Documentazione EN 🇬🇧 ↗️</a> • <a href="/bodymetrics/it/" target="_blank" rel="noopener noreferrer">📖 Documentazione IT 🇮🇹 ↗️</a> • <a href="https://github.com/org-gregoriolagamba-labs/com.garmin.bodymetrics" target="_blank" rel="noopener noreferrer">💻 GitHub ↗️</a>
+<a href="https://combocard.it/" target="_blank" rel="noopener noreferrer">🎮 Gioca ↗️</a> • <a href="/2026/12/02/combocard-gioco-di-carte-napoletane-in-tempo-reale/">📝 Articolo e guida all'installazione</a> • <a href="https://github.com/org-gregoriolagamba-projects/combocard-game" target="_blank" rel="noopener noreferrer">💻 GitHub ↗️</a>
+
+</div>
+
+</div>
+
+<div class="project-card" style="border: 2px solid var(--border); border-radius: 12px; padding: 1.5rem; transition: all 0.3s ease;">
+
+### ⌚ BodyMetrics
+
+**Garmin Connect IQ — Monkey C — 53 dispositivi supportati**
+
+Widget per smartwatch Garmin che permette di monitorare la composizione corporea direttamente sul polso, con storico, zone di riferimento a colori e obiettivi. I valori sono indicativi: non è un dispositivo medico.
+
+**Highlights:**
+- 📊 9 metriche: peso, grasso corporeo, massa muscolare, acqua, massa ossea, BMI, BMR e potenza muscolare
+- 📈 Trend a 7, 30 e 90 giorni
+- 🎯 Obiettivi personalizzati o derivati dal profilo (generale, endurance, forza)
+- ⌚ Forerunner, Fenix, Epix, Venu, Vivoactive e altre famiglie Garmin
+- 🌍 Interfaccia in 4 lingue (IT, EN, FR, ES)
+- 🔒 Dati salvati solo sul dispositivo, senza tracciamento
+
+**Release:** v1.1.0 — Ottobre 2026
+
+<div style="margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+
+<a href="/bodymetrics/" target="_blank" rel="noopener noreferrer">📖 Documentazione EN 🇬🇧 ↗️</a> • <a href="/bodymetrics/it/" target="_blank" rel="noopener noreferrer">📖 Documentazione IT 🇮🇹 ↗️</a> • <a href="/bodymetrics/privacy/" target="_blank" rel="noopener noreferrer">🔒 Privacy ↗️</a> • <a href="https://github.com/org-gregoriolagamba-labs/com.garmin.bodymetrics" target="_blank" rel="noopener noreferrer">💻 GitHub ↗️</a>
 
 </div>
 
