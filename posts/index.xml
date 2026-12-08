@@ -285,14 +285,15 @@
 Quando per mezz&amp;rsquo;ora non gioca nessuno, ComboCard si addormenta. Il primo che arriva lo sveglia: compare una schermata nera con delle scritte in inglese. Non si è rotto niente e non devi fare nulla. Aspetta circa un minuto e il gioco arriva.&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;h2 id=&#34;come-si-gioca&#34;&gt;Come si gioca&lt;/h2&gt;
-&lt;p&gt;Ogni giocatore riceve una &lt;strong&gt;cartella di 25 carte&lt;/strong&gt;, ordinata per valore (le righe) e per seme (le colonne). Quando esce una carta che hai, si copre da sola: non devi segnare niente.&lt;/p&gt;
+&lt;p&gt;Ogni giocatore riceve una &lt;strong&gt;cartella di 25 carte&lt;/strong&gt;, ordinata per valore (le righe) e per seme (le colonne). Quando esce una carta che hai, si copre da sola: non devi segnare niente. In cima alla schermata, la striscia &lt;strong&gt;«A un passo»&lt;/strong&gt; ti dice quali combinazioni ti mancano di una sola carta e quale carta ti serve.&lt;/p&gt;
 &lt;img
   src=&#34;https://gregoriolagamba.github.io/images/posts/combocard/partita.jpg&#34;
-  alt=&#34;La cartella di un giocatore durante la partita, con tre carte già coperte&#34;
+  alt=&#34;La cartella di un giocatore durante la partita, con le carte già uscite coperte da un sigillo e la striscia «A un passo» in alto&#34;
   style=&#34;
     width: 320px; display: block; margin-left: auto; margin-right: auto; &#34;
 /&gt;
 
+&lt;p&gt;Al primo accesso parte un &lt;strong&gt;breve tutorial&lt;/strong&gt; di dieci passi, sulla schermata vera di gioco e con una cartella di prova: puoi saltarlo, e riaprirlo quando vuoi dal pulsante &lt;strong&gt;Tutorial&lt;/strong&gt; della Hall.&lt;/p&gt;
 &lt;p&gt;Chi completa per primo una combinazione ottiene una quota dei crediti in palio. Le quote qui sotto sono quelle predefinite:&lt;/p&gt;
 &lt;table&gt;
 	&lt;thead&gt;
@@ -334,7 +335,10 @@ Quando per mezz&amp;rsquo;ora non gioca nessuno, ComboCard si addormenta. Il pri
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Il Jolly.&lt;/strong&gt; Ne hai uno a partita: quando ti manca una sola carta, trasforma una carta della cartella in quella che serve. Non vale per la Combocard Reale e non può mai chiudere la partita.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;L&amp;rsquo;estrazione a turno.&lt;/strong&gt; Chi crea la partita può far estrarre tutti, uno alla volta. Se non estrai in tempo la carta esce da sola e ricevi un cartellino giallo, poi rosso.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Il ritmo.&lt;/strong&gt; Chi crea la partita sceglie se giocarla in modo &lt;strong&gt;Tranquillo&lt;/strong&gt;, &lt;strong&gt;Normale&lt;/strong&gt; o &lt;strong&gt;Veloce&lt;/strong&gt;: cambiano l&amp;rsquo;attesa tra una carta e l&amp;rsquo;altra e il tempo a disposizione per estrarre. Nel ritmo Tranquillo non ci sono i cartellini.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;La pausa.&lt;/strong&gt; Chi crea la partita può metterla in pausa, per esempio per spiegare le regole a chi gioca per la prima volta: finché dura non escono carte e il tempo del turno si ferma.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Partite pubbliche o private.&lt;/strong&gt; Puoi creare una partita pubblica, aperta a tutti gli utenti online del gioco, oppure una partita privata, a cui gli amici accedono con un codice breve da copiare o condividere.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rigioca.&lt;/strong&gt; A fine partita, con un tocco su &lt;strong&gt;Rigioca con gli stessi&lt;/strong&gt;, si crea una nuova partita privata con gli stessi giocatori e le stesse regole: gli invitati hanno 10 minuti per entrare.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;L&amp;rsquo;uscita anticipata.&lt;/strong&gt; Se lasci una partita già iniziata, perdi i crediti d&amp;rsquo;ingresso.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Questa è una sintesi: il &lt;strong&gt;regolamento completo e preciso si trova dentro l&amp;rsquo;applicazione&lt;/strong&gt;, alla voce &lt;strong&gt;Le regole&lt;/strong&gt;.&lt;/p&gt;
@@ -392,16 +396,16 @@ Quando per mezz&amp;rsquo;ora non gioca nessuno, ComboCard si addormenta. Il pri
 &lt;li&gt;&lt;strong&gt;Frontend:&lt;/strong&gt; React 19, Redux Toolkit, Tailwind CSS, build con Vite.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Backend:&lt;/strong&gt; Node.js ed Express, con &lt;strong&gt;Socket.IO&lt;/strong&gt; per gli aggiornamenti in tempo reale.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Dati:&lt;/strong&gt; PostgreSQL.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qualità:&lt;/strong&gt; test automatici su backend e frontend, test end-to-end con Playwright e controlli in CI.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qualità:&lt;/strong&gt; test automatici su backend e frontend, test end-to-end con Playwright e controlli in CI. Prima di ogni push e di ogni pull request una verifica controlla che lint e test passino e che le righe modificate siano coperte dai test al 100%.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Ogni dispositivo riceve solo ciò che il suo giocatore può vedere. Il mazzo e le cartelle degli altri non arrivano mai al browser. Estrazioni, vincoli di tempo e assegnazione delle quote sono tutte &lt;strong&gt;decise dal server&lt;/strong&gt;.&lt;/p&gt;
 &lt;h2 id=&#34;costruirlo-con-lai-con-delle-regole&#34;&gt;Costruirlo con l&amp;rsquo;AI, con delle regole&lt;/h2&gt;
-&lt;p&gt;ComboCard è stato per me anche un banco di prova per lo sviluppo assistito da AI. Ho lavorato con &lt;strong&gt;Claude&lt;/strong&gt;, l&amp;rsquo;assistente di Anthropic: oltre la metà dei commit del repository lo riporta come coautore.&lt;/p&gt;
+&lt;p&gt;ComboCard è stato per me anche un banco di prova per lo sviluppo assistito da AI. Ho lavorato con &lt;strong&gt;Claude&lt;/strong&gt;, l&amp;rsquo;assistente di Anthropic: circa 9 commit su 10 del repository lo riportano come coautore.&lt;/p&gt;
 &lt;p&gt;Quello che ho trovato utile non è semplicemente &amp;ldquo;far scrivere il codice all&amp;rsquo;AI&amp;rdquo;, ma darle un contesto e dei confini:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Istruzioni di progetto&lt;/strong&gt; scritte nel repository: come salvare i dati, come autenticare, cosa un giocatore può vedere e cosa no.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Specifiche e piani&lt;/strong&gt; prima delle modifiche più grandi.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Protezioni automatiche&lt;/strong&gt; che bloccano, per esempio, la modifica dei file con i segreti e il push diretto sui rami principali.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Protezioni automatiche&lt;/strong&gt; che bloccano, per esempio, la modifica dei file con i segreti, il push diretto sui rami principali e i push senza la verifica completa.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Test&lt;/strong&gt; che controllano anche le regole di prodotto (semplicità e pulizia della user interface, user experience ottimale, ..), non solo il codice.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;L&amp;rsquo;AI ovviamente ha accelerato molto il tempo di realizzazione, ma le decisioni su cosa costruire, cosa non costruire e cosa accettare sono rimaste una responsabilità mia, umana.&lt;/p&gt;
