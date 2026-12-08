@@ -34,9 +34,11 @@ Puoi provarlo su **[combocard.it](https://combocard.it/)**. È un progetto giova
 
 ## Come si gioca
 
-Ogni giocatore riceve una **cartella di 25 carte**, ordinata per valore (le righe) e per seme (le colonne). Quando esce una carta che hai, si copre da sola: non devi segnare niente.
+Ogni giocatore riceve una **cartella di 25 carte**, ordinata per valore (le righe) e per seme (le colonne). Quando esce una carta che hai, si copre da sola: non devi segnare niente. In cima alla schermata, la striscia **«A un passo»** ti dice quali combinazioni ti mancano di una sola carta e quale carta ti serve.
 
-{{< img src="/images/posts/combocard/partita.jpg" alt="La cartella di un giocatore durante la partita, con tre carte già coperte" width="320px" align="center" >}}
+{{< img src="/images/posts/combocard/partita.jpg" alt="La cartella di un giocatore durante la partita, con le carte già uscite coperte da un sigillo e la striscia «A un passo» in alto" width="320px" align="center" >}}
+
+Al primo accesso parte un **breve tutorial** di dieci passi, sulla schermata vera di gioco e con una cartella di prova: puoi saltarlo, e riaprirlo quando vuoi dal pulsante **Tutorial** della Hall.
 
 Chi completa per primo una combinazione ottiene una quota dei crediti in palio. Le quote qui sotto sono quelle predefinite:
 
@@ -52,7 +54,10 @@ Ci sono poi alcune regole che rendono la partita più interessante:
 
 - **Il Jolly.** Ne hai uno a partita: quando ti manca una sola carta, trasforma una carta della cartella in quella che serve. Non vale per la Combocard Reale e non può mai chiudere la partita.
 - **L'estrazione a turno.** Chi crea la partita può far estrarre tutti, uno alla volta. Se non estrai in tempo la carta esce da sola e ricevi un cartellino giallo, poi rosso.
+- **Il ritmo.** Chi crea la partita sceglie se giocarla in modo **Tranquillo**, **Normale** o **Veloce**: cambiano l'attesa tra una carta e l'altra e il tempo a disposizione per estrarre. Nel ritmo Tranquillo non ci sono i cartellini.
+- **La pausa.** Chi crea la partita può metterla in pausa, per esempio per spiegare le regole a chi gioca per la prima volta: finché dura non escono carte e il tempo del turno si ferma.
 - **Partite pubbliche o private.** Puoi creare una partita pubblica, aperta a tutti gli utenti online del gioco, oppure una partita privata, a cui gli amici accedono con un codice breve da copiare o condividere.
+- **Rigioca.** A fine partita, con un tocco su **Rigioca con gli stessi**, si crea una nuova partita privata con gli stessi giocatori e le stesse regole: gli invitati hanno 10 minuti per entrare.
 - **L'uscita anticipata.** Se lasci una partita già iniziata, perdi i crediti d'ingresso.
 
 Questa è una sintesi: il **regolamento completo e preciso si trova dentro l'applicazione**, alla voce **Le regole**.
@@ -99,19 +104,19 @@ Per chi è curioso, in breve:
 - **Frontend:** React 19, Redux Toolkit, Tailwind CSS, build con Vite.
 - **Backend:** Node.js ed Express, con **Socket.IO** per gli aggiornamenti in tempo reale.
 - **Dati:** PostgreSQL.
-- **Qualità:** test automatici su backend e frontend, test end-to-end con Playwright e controlli in CI.
+- **Qualità:** test automatici su backend e frontend, test end-to-end con Playwright e controlli in CI. Prima di ogni push e di ogni pull request una verifica controlla che lint e test passino e che le righe modificate siano coperte dai test al 100%.
 
 Ogni dispositivo riceve solo ciò che il suo giocatore può vedere. Il mazzo e le cartelle degli altri non arrivano mai al browser. Estrazioni, vincoli di tempo e assegnazione delle quote sono tutte **decise dal server**.
 
 ## Costruirlo con l'AI, con delle regole
 
-ComboCard è stato per me anche un banco di prova per lo sviluppo assistito da AI. Ho lavorato con **Claude**, l'assistente di Anthropic: oltre la metà dei commit del repository lo riporta come coautore.
+ComboCard è stato per me anche un banco di prova per lo sviluppo assistito da AI. Ho lavorato con **Claude**, l'assistente di Anthropic: circa 9 commit su 10 del repository lo riportano come coautore.
 
 Quello che ho trovato utile non è semplicemente "far scrivere il codice all'AI", ma darle un contesto e dei confini:
 
 - **Istruzioni di progetto** scritte nel repository: come salvare i dati, come autenticare, cosa un giocatore può vedere e cosa no.
 - **Specifiche e piani** prima delle modifiche più grandi.
-- **Protezioni automatiche** che bloccano, per esempio, la modifica dei file con i segreti e il push diretto sui rami principali.
+- **Protezioni automatiche** che bloccano, per esempio, la modifica dei file con i segreti, il push diretto sui rami principali e i push senza la verifica completa.
 - **Test** che controllano anche le regole di prodotto (semplicità e pulizia della user interface, user experience ottimale, ..), non solo il codice.
 
 L'AI ovviamente ha accelerato molto il tempo di realizzazione, ma le decisioni su cosa costruire, cosa non costruire e cosa accettare sono rimaste una responsabilità mia, umana.
