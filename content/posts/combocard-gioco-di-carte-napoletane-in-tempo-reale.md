@@ -91,11 +91,11 @@ Se il pulsante non compare, controlla di non averla già installata, oppure usa 
 3. Scorri e tocca **Aggiungi a Home**.
 4. Tocca **Aggiungi**: l'icona di ComboCard compare sulla Home.
 
+{{< img src="/images/posts/combocard/installa-ios.jpg" alt="I passi per aggiungere ComboCard alla Home nella finestra Info e contatti su iPhone" width="320px" align="center" >}}
+
 Gli stessi passi sono riportati anche dentro l'app. Per portare gli amici a giocare, nella Hall c'è l'icona di **condivisione** accanto a quella di uscita: prepara un breve messaggio con il link, da condividere o copiare.
 
 {{< img src="/images/posts/combocard/hall.jpg" alt="La Hall di ComboCard con l'icona di condivisione in alto, il link Installa e la versione 3.9.1 in fondo" width="320px" align="center" >}}
-
-{{< img src="/images/posts/combocard/installa-ios.jpg" alt="I passi per aggiungere ComboCard alla Home nella finestra Info e contatti su iPhone" width="320px" align="center" >}}
 
 Quando esce una nuova versione, l'app te la propone e non la applica nel mezzo di una partita. Se durante la partita il collegamento va in ritardo, l'app se ne accorge da sola e te lo dice: con un tocco su **Segnala** puoi inviare i dettagli al supporto, dopo averli letti.
 
