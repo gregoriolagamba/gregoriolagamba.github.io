@@ -34,7 +34,7 @@ Puoi provarlo su **[combocard.it](https://combocard.it/)**. È un progetto giova
 
 ## Come si gioca
 
-Ogni giocatore riceve una **cartella di 25 carte**, ordinata per valore (le righe) e per seme (le colonne). Quando esce una carta che hai, si copre da sola: non devi segnare niente. In cima alla schermata, la striscia **«A un passo»** ti dice quali combinazioni ti mancano di una sola carta e quale carta ti serve.
+Ogni giocatore riceve una **cartella di 25 carte**, ordinata per valore (le righe) e per seme (le colonne). All'avvio della partita le cartelle vengono assegnate in ordine casuale e fatte il più possibile **diverse tra loro**, così è meno probabile che due giocatori completino la stessa combinazione con la stessa estrazione e si dividano il premio. Quando esce una carta che hai, si copre da sola: non devi segnare niente. In cima alla schermata, la striscia **«A un passo»** ti dice quali combinazioni ti mancano di una sola carta e quale carta ti serve.
 
 {{< img src="/images/posts/combocard/partita.jpg" alt="La cartella di un giocatore durante la partita, con le carte già uscite coperte da un sigillo e la striscia «A un passo» in alto" width="320px" align="center" >}}
 
@@ -91,11 +91,11 @@ Se il pulsante non compare, controlla di non averla già installata, oppure usa 
 3. Scorri e tocca **Aggiungi a Home**.
 4. Tocca **Aggiungi**: l'icona di ComboCard compare sulla Home.
 
-Gli stessi passi sono riportati anche dentro l'app.
+Gli stessi passi sono riportati anche dentro l'app. E se vuoi portare gli amici a giocare, dalla Hall il pulsante **Invita gli amici a scaricare l'app** prepara un breve messaggio con il link, da condividere o copiare.
 
 {{< img src="/images/posts/combocard/installa-ios.jpg" alt="I passi per aggiungere ComboCard alla Home nella finestra Info e contatti su iPhone" width="320px" align="center" >}}
 
-Quando esce una nuova versione, l'app te la propone e non la applica nel mezzo di una partita.
+Quando esce una nuova versione, l'app te la propone e non la applica nel mezzo di una partita. Se durante la partita il collegamento va in ritardo, l'app se ne accorge da sola e te lo dice: con un tocco su **Segnala** puoi inviare i dettagli al supporto, dopo averli letti.
 
 ## Com'è fatto
 
