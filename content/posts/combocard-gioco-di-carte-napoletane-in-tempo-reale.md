@@ -70,7 +70,7 @@ Le carte meritano due parole: le illustrazioni derivano da un **mazzo napoletano
 
 ComboCard è una **PWA** (*Progressive Web App*): un sito che puoi aggiungere alla schermata Home e usare come un'app, a schermo intero e con la sua icona. Non serve passare da uno store. Per giocare serve comunque la connessione.
 
-Il punto di partenza è lo stesso per tutti: apri [combocard.it](https://combocard.it/) dal telefono e tocca **Info e contatti**, in fondo alla schermata di accesso.
+Il punto di partenza è lo stesso per tutti: apri [combocard.it](https://combocard.it/) dal telefono e tocca **Info e contatti**, in fondo alla schermata di accesso. Dopo l'accesso trovi lo stesso invito anche nella Hall, con il link **Installa**, che apre la stessa finestra.
 
 {{< img src="/images/posts/combocard/accesso.jpg" alt="La schermata di accesso di ComboCard con il collegamento Info e contatti in basso" width="320px" align="center" >}}
 
@@ -91,7 +91,9 @@ Se il pulsante non compare, controlla di non averla già installata, oppure usa 
 3. Scorri e tocca **Aggiungi a Home**.
 4. Tocca **Aggiungi**: l'icona di ComboCard compare sulla Home.
 
-Gli stessi passi sono riportati anche dentro l'app. E se vuoi portare gli amici a giocare, dalla Hall il pulsante **Invita gli amici a scaricare l'app** prepara un breve messaggio con il link, da condividere o copiare.
+Gli stessi passi sono riportati anche dentro l'app. Per portare gli amici a giocare, nella Hall c'è l'icona di **condivisione** accanto a quella di uscita: prepara un breve messaggio con il link, da condividere o copiare.
+
+{{< img src="/images/posts/combocard/hall.jpg" alt="La Hall di ComboCard con l'icona di condivisione in alto, il link Installa e la versione 3.9.1 in fondo" width="320px" align="center" >}}
 
 {{< img src="/images/posts/combocard/installa-ios.jpg" alt="I passi per aggiungere ComboCard alla Home nella finestra Info e contatti su iPhone" width="320px" align="center" >}}
 
