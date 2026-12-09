@@ -352,7 +352,7 @@ Quando per mezz&amp;rsquo;ora non gioca nessuno, ComboCard si addormenta. Il pri
 &lt;p&gt;Le carte meritano due parole: le illustrazioni derivano da un &lt;strong&gt;mazzo napoletano stampato a Napoli nel 1875&lt;/strong&gt; da Luigi Pignalosa, oggi nella collezione del &lt;a href=&#34;https://www.britishmuseum.org/collection/object/P_1875-1211-172-211&#34;&gt;British Museum&lt;/a&gt;, nelle fotografie disponibili su Wikimedia Commons.&lt;/p&gt;
 &lt;h2 id=&#34;installarlo-sul-telefono&#34;&gt;Installarlo sul telefono&lt;/h2&gt;
 &lt;p&gt;ComboCard è una &lt;strong&gt;PWA&lt;/strong&gt; (&lt;em&gt;Progressive Web App&lt;/em&gt;): un sito che puoi aggiungere alla schermata Home e usare come un&amp;rsquo;app, a schermo intero e con la sua icona. Non serve passare da uno store. Per giocare serve comunque la connessione.&lt;/p&gt;
-&lt;p&gt;Il punto di partenza è lo stesso per tutti: apri &lt;a href=&#34;https://combocard.it/&#34;&gt;combocard.it&lt;/a&gt; dal telefono e tocca &lt;strong&gt;Info e contatti&lt;/strong&gt;, in fondo alla schermata di accesso.&lt;/p&gt;
+&lt;p&gt;Il punto di partenza è lo stesso per tutti: apri &lt;a href=&#34;https://combocard.it/&#34;&gt;combocard.it&lt;/a&gt; dal telefono e tocca &lt;strong&gt;Info e contatti&lt;/strong&gt;, in fondo alla schermata di accesso. Dopo l&amp;rsquo;accesso trovi lo stesso invito anche nella Hall, con il link &lt;strong&gt;Installa&lt;/strong&gt;, che apre la stessa finestra.&lt;/p&gt;
 &lt;img
   src=&#34;https://gregoriolagamba.github.io/images/posts/combocard/accesso.jpg&#34;
   alt=&#34;La schermata di accesso di ComboCard con il collegamento Info e contatti in basso&#34;
@@ -381,7 +381,14 @@ Quando per mezz&amp;rsquo;ora non gioca nessuno, ComboCard si addormenta. Il pri
 &lt;li&gt;Scorri e tocca &lt;strong&gt;Aggiungi a Home&lt;/strong&gt;.&lt;/li&gt;
 &lt;li&gt;Tocca &lt;strong&gt;Aggiungi&lt;/strong&gt;: l&amp;rsquo;icona di ComboCard compare sulla Home.&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;Gli stessi passi sono riportati anche dentro l&amp;rsquo;app. E se vuoi portare gli amici a giocare, dalla Hall il pulsante &lt;strong&gt;Invita gli amici a scaricare l&amp;rsquo;app&lt;/strong&gt; prepara un breve messaggio con il link, da condividere o copiare.&lt;/p&gt;
+&lt;p&gt;Gli stessi passi sono riportati anche dentro l&amp;rsquo;app. Per portare gli amici a giocare, nella Hall c&amp;rsquo;è l&amp;rsquo;icona di &lt;strong&gt;condivisione&lt;/strong&gt; accanto a quella di uscita: prepara un breve messaggio con il link, da condividere o copiare.&lt;/p&gt;
+&lt;img
+  src=&#34;https://gregoriolagamba.github.io/images/posts/combocard/hall.jpg&#34;
+  alt=&#34;La Hall di ComboCard con l&amp;#39;icona di condivisione in alto, il link Installa e la versione 3.9.1 in fondo&#34;
+  style=&#34;
+    width: 320px; display: block; margin-left: auto; margin-right: auto; &#34;
+/&gt;
+
 &lt;img
   src=&#34;https://gregoriolagamba.github.io/images/posts/combocard/installa-ios.jpg&#34;
   alt=&#34;I passi per aggiungere ComboCard alla Home nella finestra Info e contatti su iPhone&#34;
