@@ -91,7 +91,12 @@ jobs:
 
         if [ -n "$PR_NUMBER" ]; then
           echo "Enabling auto-merge on PR #$PR_NUMBER"
-          gh pr merge "$PR_NUMBER" --auto --merge
+          # --auto fails with "clean status" when nothing is left to wait for
+          # (no required checks on master): in that case merge directly.
+          if ! gh pr merge "$PR_NUMBER" --auto --merge; then
+            echo "Auto-merge not available, merging PR #$PR_NUMBER directly"
+            gh pr merge "$PR_NUMBER" --merge
+          fi
         else
           echo "ERROR: PR not found after creation attempt"
           exit 1
