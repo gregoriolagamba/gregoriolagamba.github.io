@@ -285,7 +285,7 @@
 Quando per mezz&amp;rsquo;ora non gioca nessuno, ComboCard si addormenta. Il primo che arriva lo sveglia: compare una schermata nera con delle scritte in inglese. Non si è rotto niente e non devi fare nulla. Aspetta circa un minuto e il gioco arriva.&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;h2 id=&#34;come-si-gioca&#34;&gt;Come si gioca&lt;/h2&gt;
-&lt;p&gt;Ogni giocatore riceve una &lt;strong&gt;cartella di 25 carte&lt;/strong&gt;, ordinata per valore (le righe) e per seme (le colonne). Quando esce una carta che hai, si copre da sola: non devi segnare niente. In cima alla schermata, la striscia &lt;strong&gt;«A un passo»&lt;/strong&gt; ti dice quali combinazioni ti mancano di una sola carta e quale carta ti serve.&lt;/p&gt;
+&lt;p&gt;Ogni giocatore riceve una &lt;strong&gt;cartella di 25 carte&lt;/strong&gt;, ordinata per valore (le righe) e per seme (le colonne). All&amp;rsquo;avvio della partita le cartelle vengono assegnate in ordine casuale e fatte il più possibile &lt;strong&gt;diverse tra loro&lt;/strong&gt;, così è meno probabile che due giocatori completino la stessa combinazione con la stessa estrazione e si dividano il premio. Quando esce una carta che hai, si copre da sola: non devi segnare niente. In cima alla schermata, la striscia &lt;strong&gt;«A un passo»&lt;/strong&gt; ti dice quali combinazioni ti mancano di una sola carta e quale carta ti serve.&lt;/p&gt;
 &lt;img
   src=&#34;https://gregoriolagamba.github.io/images/posts/combocard/partita.jpg&#34;
   alt=&#34;La cartella di un giocatore durante la partita, con le carte già uscite coperte da un sigillo e la striscia «A un passo» in alto&#34;
@@ -381,7 +381,7 @@ Quando per mezz&amp;rsquo;ora non gioca nessuno, ComboCard si addormenta. Il pri
 &lt;li&gt;Scorri e tocca &lt;strong&gt;Aggiungi a Home&lt;/strong&gt;.&lt;/li&gt;
 &lt;li&gt;Tocca &lt;strong&gt;Aggiungi&lt;/strong&gt;: l&amp;rsquo;icona di ComboCard compare sulla Home.&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;Gli stessi passi sono riportati anche dentro l&amp;rsquo;app.&lt;/p&gt;
+&lt;p&gt;Gli stessi passi sono riportati anche dentro l&amp;rsquo;app. E se vuoi portare gli amici a giocare, dalla Hall il pulsante &lt;strong&gt;Invita gli amici a scaricare l&amp;rsquo;app&lt;/strong&gt; prepara un breve messaggio con il link, da condividere o copiare.&lt;/p&gt;
 &lt;img
   src=&#34;https://gregoriolagamba.github.io/images/posts/combocard/installa-ios.jpg&#34;
   alt=&#34;I passi per aggiungere ComboCard alla Home nella finestra Info e contatti su iPhone&#34;
@@ -389,7 +389,7 @@ Quando per mezz&amp;rsquo;ora non gioca nessuno, ComboCard si addormenta. Il pri
     width: 320px; display: block; margin-left: auto; margin-right: auto; &#34;
 /&gt;
 
-&lt;p&gt;Quando esce una nuova versione, l&amp;rsquo;app te la propone e non la applica nel mezzo di una partita.&lt;/p&gt;
+&lt;p&gt;Quando esce una nuova versione, l&amp;rsquo;app te la propone e non la applica nel mezzo di una partita. Se durante la partita il collegamento va in ritardo, l&amp;rsquo;app se ne accorge da sola e te lo dice: con un tocco su &lt;strong&gt;Segnala&lt;/strong&gt; puoi inviare i dettagli al supporto, dopo averli letti.&lt;/p&gt;
 &lt;h2 id=&#34;comè-fatto&#34;&gt;Com&amp;rsquo;è fatto&lt;/h2&gt;
 &lt;p&gt;Per chi è curioso, in breve:&lt;/p&gt;
 &lt;ul&gt;
