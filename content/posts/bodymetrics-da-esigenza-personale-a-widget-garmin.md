@@ -134,7 +134,7 @@ Un progetto personale diventa interessante anche per gli altri quando non parte 
 
 Se vuoi approfondire il progetto, qui trovi i riferimenti principali:
 
-- [Repository GitHub](https://github.com/org-gregoriolagamba-labs/com.garmin.bodymetrics)
+- [Repository GitHub](https://github.com/org-gregoriolagamba-projects/com.garmin.bodymetrics)
 - [Documentazione completa](https://gregoriolagamba.github.io/bodymetrics/)
 - [Documentazione in italiano](https://gregoriolagamba.github.io/bodymetrics/it/)
 - [Garmin Connect IQ Store](https://apps.garmin.com/)
