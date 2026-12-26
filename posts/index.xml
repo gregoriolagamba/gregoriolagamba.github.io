@@ -240,12 +240,12 @@
 &lt;p&gt;Il libro conta circa 40 pagine ed è pensato per essere letto in una o due sere.&lt;/p&gt;
 &lt;h2 id=&#34;come-sono-fatte-le-pagine&#34;&gt;Come sono fatte le pagine&lt;/h2&gt;
 &lt;p&gt;Ho voluto che ogni concetto avesse un grafico a colori, per capirlo a colpo d&amp;rsquo;occhio. Tutti i grafici sono &lt;strong&gt;illustrazioni originali, realizzate su dati simulati&lt;/strong&gt;: servono a mostrare come funziona uno strumento, non a documentare l&amp;rsquo;andamento di un mercato reale.&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;Grafico a candele: anatomia di una candela rialzista e ribassista e una serie di prezzi&#34; loading=&#34;lazy&#34; src=&#34;https://gregoriolagamba.github.io/images/posts/analisi-tecnica/fig_candles.jpg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;Grafico a candele: anatomia di una candela rialzista e ribassista e una serie di prezzi&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://gregoriolagamba.github.io/images/posts/analisi-tecnica/fig_candles.jpg&#34;&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Le candele giapponesi: a sinistra l&amp;rsquo;anatomia di una candela, a destra una serie di prezzi simulati.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;RSI a 14 periodi con le zone di ipercomprato e ipervenduto&#34; loading=&#34;lazy&#34; src=&#34;https://gregoriolagamba.github.io/images/posts/analisi-tecnica/fig_rsi.jpg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;RSI a 14 periodi con le zone di ipercomprato e ipervenduto&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://gregoriolagamba.github.io/images/posts/analisi-tecnica/fig_rsi.jpg&#34;&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;L&amp;rsquo;RSI con le zone di ipercomprato (sopra 70) e ipervenduto (sotto 30).&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;L&amp;rsquo;ultima parte del libro mette insieme gli strumenti in un esempio completo: un&amp;rsquo;azione ipotetica, un supporto che coincide con un livello di Fibonacci, un segnale dell&amp;rsquo;RSI e il calcolo del rischio con ingresso, stop e obiettivo.&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;Esempio operativo con supporto, RSI, ingresso, stop e obiettivo&#34; loading=&#34;lazy&#34; src=&#34;https://gregoriolagamba.github.io/images/posts/analisi-tecnica/fig_esempio.jpg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;Esempio operativo con supporto, RSI, ingresso, stop e obiettivo&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://gregoriolagamba.github.io/images/posts/analisi-tecnica/fig_esempio.jpg&#34;&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Il caso di esempio: i numeri sono inventati e servono solo per fare pratica.&lt;/em&gt;&lt;/p&gt;
 &lt;h2 id=&#34;cosa-non-è-questo-manuale&#34;&gt;Cosa non è questo manuale&lt;/h2&gt;
 &lt;p&gt;Vale la pena essere onesti sui limiti:&lt;/p&gt;
