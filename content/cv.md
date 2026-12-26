@@ -100,7 +100,7 @@ Attività di consulenza presso OneAns, Italtel e ING Direct. Sviluppo di applica
 
 Widget per Garmin pensato per rendere più leggibili i dati di composizione corporea, integrando metriche, trend storici, soglie di riferimento e obiettivi personalizzati su smartwatch. Progetto nato da un'esigenza concreta, documentato e condiviso con la community.
 
-[Repository GitHub](https://github.com/org-gregoriolagamba-labs/com.garmin.bodymetrics) · [Documentazione](https://gregoriolagamba.github.io/bodymetrics/)
+[Repository GitHub](https://github.com/org-gregoriolagamba-projects/com.garmin.bodymetrics) · [Documentazione](https://gregoriolagamba.github.io/bodymetrics/)
 
 ## Competenze
 

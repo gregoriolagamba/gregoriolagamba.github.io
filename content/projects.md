@@ -52,11 +52,11 @@ Widget per smartwatch Garmin che permette di monitorare la composizione corporea
 - 🌍 Interfaccia in 4 lingue (IT, EN, FR, ES)
 - 🔒 Dati salvati solo sul dispositivo, senza tracciamento
 
-**Release:** v1.1.0 — Ottobre 2026
+**Release:** v1.1.1 — Dicembre 2026
 
 <div style="margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap;">
 
-<a href="/bodymetrics/" target="_blank" rel="noopener noreferrer">📖 Documentazione EN 🇬🇧 ↗️</a> • <a href="/bodymetrics/it/" target="_blank" rel="noopener noreferrer">📖 Documentazione IT 🇮🇹 ↗️</a> • <a href="/bodymetrics/privacy/" target="_blank" rel="noopener noreferrer">🔒 Privacy ↗️</a> • <a href="https://github.com/org-gregoriolagamba-labs/com.garmin.bodymetrics" target="_blank" rel="noopener noreferrer">💻 GitHub ↗️</a>
+<a href="/bodymetrics/" target="_blank" rel="noopener noreferrer">📖 Documentazione EN 🇬🇧 ↗️</a> • <a href="/bodymetrics/it/" target="_blank" rel="noopener noreferrer">📖 Documentazione IT 🇮🇹 ↗️</a> • <a href="/bodymetrics/privacy/" target="_blank" rel="noopener noreferrer">🔒 Privacy ↗️</a> • <a href="https://github.com/org-gregoriolagamba-projects/com.garmin.bodymetrics" target="_blank" rel="noopener noreferrer">💻 GitHub ↗️</a>
 
 </div>
 
